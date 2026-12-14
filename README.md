@@ -13,7 +13,7 @@
 🔭 &nbsp;I'm currently working on **MVP website for a small business here at Arayat. And a 3D render project**  
 🌱 &nbsp;I'm currently learning **Artificial Intelligence and Circuits**  
 👯 &nbsp;I'm looking to collaborate on **anyone. I am willing to learn, collaborate, and make connection to all.**  
-💬 &nbsp;Ask me about **AI , CALCULUS, DIFFERENTIAL EQUATIONS, CIRCUITS**  
+💬 &nbsp;Ask me about **AI , CALCULUS, DIFFERENTIAL EQUATIONS, ELECTRONICS, ELECTRICAL**  
 😄 &nbsp;Pronouns: **HIM**  
 ⚡ &nbsp;Fun fact: **I am a 2nd-year student who is still learning and have lot more to go.**
 

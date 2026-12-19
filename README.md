@@ -13,7 +13,7 @@
 🔭 &nbsp;I'm currently working on **Learning Electronics and AI**  
 🌱 &nbsp;I'm currently learning **Artificial Intelligence and Circuits**  
 👯 &nbsp;I'm looking to collaborate on **anyone. I am willing to learn, collaborate, and make connection to all.**  
-💬 &nbsp;Ask me about **AI , MATHEMATICS, ELECTRONICS, ELECTRICAL**  
+💬 &nbsp;Ask me about **AI, MATHEMATICS, ELECTRONICS, ELECTRICAL, VIBE CODING**  
 😄 &nbsp;Pronouns: **HIM**  
 ⚡ &nbsp;Fun fact: **I am a 2nd-year student who is still learning and have lot more to go.**
 

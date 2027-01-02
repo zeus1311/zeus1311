@@ -11,7 +11,7 @@
 ### 🚀 About Me
 
 🔭 &nbsp;I'm currently working on **Personal project (reverse engineer website) for my friend**  
-🌱 &nbsp;I'm currently learning **Artificial Intelligence and Circuits**  
+🌱 &nbsp;I'm currently learning **Matlab Onramp and Python OOP**  
 👯 &nbsp;I'm looking to collaborate on **anyone. I am willing to learn, collaborate, and make connection to all.**  
 💬 &nbsp;Ask me about **AI, MATHEMATICS, ELECTRONICS, ELECTRICAL, VIBE CODING**  
 😄 &nbsp;Pronouns: **HIM**  
